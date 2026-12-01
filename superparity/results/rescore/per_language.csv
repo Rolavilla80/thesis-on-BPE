@@ -1,0 +1,241 @@
+table,tokenizer,language,old_tokens_per_line,new_tokens_per_line
+"80k, five recipes",plain BPE,eng_Latn,45.655,31.407
+"80k, five recipes",plain BPE,deu_Latn,52.726,36.5
+"80k, five recipes",plain BPE,rus_Cyrl,57.092,40.042
+"80k, five recipes",plain BPE,arb_Arab,49.703,35.165
+"80k, five recipes",plain BPE,zho_Hans,30.646,30.75
+"80k, five recipes",plain BPE,jpn_Jpan,33.598,34.037
+"80k, five recipes",plain BPE,hin_Deva,61.409,39.889
+"80k, five recipes",plain BPE,tha_Thai,38.129,38.371
+"80k, five recipes",plain BPE,kor_Hang,40.823,32.527
+"80k, five recipes",plain BPE,tur_Latn,49.061,32.464
+"80k, five recipes",parity-aware BPE,eng_Latn,50.385,37.132
+"80k, five recipes",parity-aware BPE,deu_Latn,52.591,36.793
+"80k, five recipes",parity-aware BPE,rus_Cyrl,56.361,36.419
+"80k, five recipes",parity-aware BPE,arb_Arab,50.688,36.53
+"80k, five recipes",parity-aware BPE,zho_Hans,35.664,35.902
+"80k, five recipes",parity-aware BPE,jpn_Jpan,36.293,36.833
+"80k, five recipes",parity-aware BPE,hin_Deva,56.998,36.423
+"80k, five recipes",parity-aware BPE,tha_Thai,36.797,36.745
+"80k, five recipes",parity-aware BPE,kor_Hang,44.076,36.835
+"80k, five recipes",parity-aware BPE,tur_Latn,51.372,36.922
+"80k, five recipes",SuperBPE,eng_Latn,28.931,28.349
+"80k, five recipes",SuperBPE,deu_Latn,34.734,34.066
+"80k, five recipes",SuperBPE,rus_Cyrl,39.629,38.965
+"80k, five recipes",SuperBPE,arb_Arab,35.182,34.573
+"80k, five recipes",SuperBPE,zho_Hans,29.359,29.556
+"80k, five recipes",SuperBPE,jpn_Jpan,31.466,31.686
+"80k, five recipes",SuperBPE,hin_Deva,36.677,35.875
+"80k, five recipes",SuperBPE,tha_Thai,39.439,39.637
+"80k, five recipes",SuperBPE,kor_Hang,31.63,31.15
+"80k, five recipes",SuperBPE,tur_Latn,31.652,30.817
+"80k, five recipes",BPE > parity > SuperBPE,eng_Latn,29.757,29.197
+"80k, five recipes",BPE > parity > SuperBPE,deu_Latn,35.044,34.26
+"80k, five recipes",BPE > parity > SuperBPE,rus_Cyrl,36.625,35.783
+"80k, five recipes",BPE > parity > SuperBPE,arb_Arab,35.947,35.381
+"80k, five recipes",BPE > parity > SuperBPE,zho_Hans,29.924,30.325
+"80k, five recipes",BPE > parity > SuperBPE,jpn_Jpan,32.245,32.577
+"80k, five recipes",BPE > parity > SuperBPE,hin_Deva,34.673,33.752
+"80k, five recipes",BPE > parity > SuperBPE,tha_Thai,37.956,38.08
+"80k, five recipes",BPE > parity > SuperBPE,kor_Hang,32.087,31.598
+"80k, five recipes",BPE > parity > SuperBPE,tur_Latn,32.336,31.598
+"80k, five recipes",BPE > SuperBPE > parity,eng_Latn,32.416,31.857
+"80k, five recipes",BPE > SuperBPE > parity,deu_Latn,35.796,35.078
+"80k, five recipes",BPE > SuperBPE > parity,rus_Cyrl,35.241,34.612
+"80k, five recipes",BPE > SuperBPE > parity,arb_Arab,34.852,34.275
+"80k, five recipes",BPE > SuperBPE > parity,zho_Hans,32.379,32.791
+"80k, five recipes",BPE > SuperBPE > parity,jpn_Jpan,34.242,34.692
+"80k, five recipes",BPE > SuperBPE > parity,hin_Deva,34.938,34.129
+"80k, five recipes",BPE > SuperBPE > parity,tha_Thai,33.906,33.998
+"80k, five recipes",BPE > SuperBPE > parity,kor_Hang,34.929,34.499
+"80k, five recipes",BPE > SuperBPE > parity,tur_Latn,35.303,34.693
+8k recipes,plain BPE,eng_Latn,56.672,46.646
+8k recipes,plain BPE,deu_Latn,65.06,54.222
+8k recipes,plain BPE,rus_Cyrl,70.73,63.771
+8k recipes,plain BPE,arb_Arab,61.779,54.009
+8k recipes,plain BPE,zho_Hans,45.462,46.634
+8k recipes,plain BPE,jpn_Jpan,50.266,51.607
+8k recipes,plain BPE,hin_Deva,77.133,61.151
+8k recipes,plain BPE,tha_Thai,66.598,67.513
+8k recipes,plain BPE,kor_Hang,52.925,49.451
+8k recipes,plain BPE,tur_Latn,58.828,49.97
+8k recipes,parity-aware BPE,eng_Latn,61.48,55.152
+8k recipes,parity-aware BPE,deu_Latn,65.085,55.173
+8k recipes,parity-aware BPE,rus_Cyrl,65.255,54.499
+8k recipes,parity-aware BPE,arb_Arab,62.665,55.017
+8k recipes,parity-aware BPE,zho_Hans,52.488,54.146
+8k recipes,parity-aware BPE,jpn_Jpan,53.565,55.036
+8k recipes,parity-aware BPE,hin_Deva,72.835,54.769
+8k recipes,parity-aware BPE,tha_Thai,54.374,54.98
+8k recipes,parity-aware BPE,kor_Hang,56.823,54.792
+8k recipes,parity-aware BPE,tur_Latn,62.574,55.092
+8k recipes,"BPE then parity, t=2000",eng_Latn,61.607,55.05
+8k recipes,"BPE then parity, t=2000",deu_Latn,65.814,55.155
+8k recipes,"BPE then parity, t=2000",rus_Cyrl,65.238,54.47
+8k recipes,"BPE then parity, t=2000",arb_Arab,62.666,54.992
+8k recipes,"BPE then parity, t=2000",zho_Hans,52.391,54.068
+8k recipes,"BPE then parity, t=2000",jpn_Jpan,53.542,55.0
+8k recipes,"BPE then parity, t=2000",hin_Deva,72.816,54.731
+8k recipes,"BPE then parity, t=2000",tha_Thai,54.37,54.955
+8k recipes,"BPE then parity, t=2000",kor_Hang,56.814,54.754
+8k recipes,"BPE then parity, t=2000",tur_Latn,63.16,54.998
+8k recipes,"BPE then parity, t=4000",eng_Latn,60.054,52.443
+8k recipes,"BPE then parity, t=4000",deu_Latn,65.92,55.184
+8k recipes,"BPE then parity, t=4000",rus_Cyrl,65.224,54.483
+8k recipes,"BPE then parity, t=4000",arb_Arab,62.631,54.978
+8k recipes,"BPE then parity, t=4000",zho_Hans,52.57,54.102
+8k recipes,"BPE then parity, t=4000",jpn_Jpan,53.411,54.962
+8k recipes,"BPE then parity, t=4000",hin_Deva,72.828,54.736
+8k recipes,"BPE then parity, t=4000",tha_Thai,54.373,54.943
+8k recipes,"BPE then parity, t=4000",kor_Hang,56.885,54.71
+8k recipes,"BPE then parity, t=4000",tur_Latn,62.366,55.085
+8k recipes,"BPE then parity, t=6000",eng_Latn,57.946,48.704
+8k recipes,"BPE then parity, t=6000",deu_Latn,66.862,56.95
+8k recipes,"BPE then parity, t=6000",rus_Cyrl,66.053,56.153
+8k recipes,"BPE then parity, t=6000",arb_Arab,63.907,56.638
+8k recipes,"BPE then parity, t=6000",zho_Hans,48.145,49.451
+8k recipes,"BPE then parity, t=6000",jpn_Jpan,53.315,54.832
+8k recipes,"BPE then parity, t=6000",hin_Deva,73.871,56.415
+8k recipes,"BPE then parity, t=6000",tha_Thai,56.269,56.907
+8k recipes,"BPE then parity, t=6000",kor_Hang,54.725,52.096
+8k recipes,"BPE then parity, t=6000",tur_Latn,61.249,52.887
+8k recipes,"SuperBPE, t=2000",eng_Latn,45.261,44.961
+8k recipes,"SuperBPE, t=2000",deu_Latn,54.274,53.678
+8k recipes,"SuperBPE, t=2000",rus_Cyrl,63.492,63.318
+8k recipes,"SuperBPE, t=2000",arb_Arab,54.345,54.176
+8k recipes,"SuperBPE, t=2000",zho_Hans,44.404,45.453
+8k recipes,"SuperBPE, t=2000",jpn_Jpan,48.223,49.191
+8k recipes,"SuperBPE, t=2000",hin_Deva,60.617,59.966
+8k recipes,"SuperBPE, t=2000",tha_Thai,67.9,68.275
+8k recipes,"SuperBPE, t=2000",kor_Hang,48.428,48.267
+8k recipes,"SuperBPE, t=2000",tur_Latn,50.106,49.818
+20k recipes,plain BPE,eng_Latn,52.098,39.036
+20k recipes,plain BPE,deu_Latn,59.667,45.929
+20k recipes,plain BPE,rus_Cyrl,63.378,52.468
+20k recipes,plain BPE,arb_Arab,55.447,45.557
+20k recipes,plain BPE,zho_Hans,37.944,38.388
+20k recipes,plain BPE,jpn_Jpan,42.395,43.218
+20k recipes,plain BPE,hin_Deva,69.572,50.542
+20k recipes,plain BPE,tha_Thai,52.042,52.657
+20k recipes,plain BPE,kor_Hang,47.115,41.03
+20k recipes,plain BPE,tur_Latn,53.899,41.451
+20k recipes,parity-aware BPE,eng_Latn,55.955,45.649
+20k recipes,parity-aware BPE,deu_Latn,57.83,45.653
+20k recipes,parity-aware BPE,rus_Cyrl,59.602,45.17
+20k recipes,parity-aware BPE,arb_Arab,55.444,45.257
+20k recipes,parity-aware BPE,zho_Hans,43.766,44.599
+20k recipes,parity-aware BPE,jpn_Jpan,44.411,45.389
+20k recipes,parity-aware BPE,hin_Deva,65.217,45.385
+20k recipes,parity-aware BPE,tha_Thai,45.011,45.363
+20k recipes,parity-aware BPE,kor_Hang,50.184,45.332
+20k recipes,parity-aware BPE,tur_Latn,56.403,45.527
+20k recipes,"BPE then parity, t=4000",eng_Latn,56.313,45.693
+20k recipes,"BPE then parity, t=4000",deu_Latn,59.503,45.558
+20k recipes,"BPE then parity, t=4000",rus_Cyrl,59.611,45.176
+20k recipes,"BPE then parity, t=4000",arb_Arab,55.462,45.26
+20k recipes,"BPE then parity, t=4000",zho_Hans,43.774,44.638
+20k recipes,"BPE then parity, t=4000",jpn_Jpan,44.425,45.407
+20k recipes,"BPE then parity, t=4000",hin_Deva,65.217,45.403
+20k recipes,"BPE then parity, t=4000",tha_Thai,45.03,45.371
+20k recipes,"BPE then parity, t=4000",kor_Hang,50.189,45.332
+20k recipes,"BPE then parity, t=4000",tur_Latn,56.38,45.468
+20k recipes,"BPE then parity, t=8000",eng_Latn,55.747,45.615
+20k recipes,"BPE then parity, t=8000",deu_Latn,59.564,45.502
+20k recipes,"BPE then parity, t=8000",rus_Cyrl,59.53,45.125
+20k recipes,"BPE then parity, t=8000",arb_Arab,55.373,45.221
+20k recipes,"BPE then parity, t=8000",zho_Hans,43.591,44.526
+20k recipes,"BPE then parity, t=8000",jpn_Jpan,44.298,45.359
+20k recipes,"BPE then parity, t=8000",hin_Deva,65.131,45.366
+20k recipes,"BPE then parity, t=8000",tha_Thai,44.903,45.314
+20k recipes,"BPE then parity, t=8000",kor_Hang,50.077,45.27
+20k recipes,"BPE then parity, t=8000",tur_Latn,56.275,45.483
+20k recipes,"BPE then parity, t=12000",eng_Latn,53.683,42.86
+20k recipes,"BPE then parity, t=12000",deu_Latn,59.55,45.77
+20k recipes,"BPE then parity, t=12000",rus_Cyrl,59.892,45.456
+20k recipes,"BPE then parity, t=12000",arb_Arab,55.406,45.527
+20k recipes,"BPE then parity, t=12000",zho_Hans,41.5,42.241
+20k recipes,"BPE then parity, t=12000",jpn_Jpan,44.663,45.656
+20k recipes,"BPE then parity, t=12000",hin_Deva,65.143,45.597
+20k recipes,"BPE then parity, t=12000",tha_Thai,45.171,45.654
+20k recipes,"BPE then parity, t=12000",kor_Hang,49.743,45.024
+20k recipes,"BPE then parity, t=12000",tur_Latn,55.976,45.655
+20k recipes,"SuperBPE, t=4000",eng_Latn,37.564,37.136
+20k recipes,"SuperBPE, t=4000",deu_Latn,45.375,44.594
+20k recipes,"SuperBPE, t=4000",rus_Cyrl,52.416,52.145
+20k recipes,"SuperBPE, t=4000",arb_Arab,45.544,45.218
+20k recipes,"SuperBPE, t=4000",zho_Hans,36.465,37.31
+20k recipes,"SuperBPE, t=4000",jpn_Jpan,39.936,40.702
+20k recipes,"SuperBPE, t=4000",hin_Deva,49.355,48.635
+20k recipes,"SuperBPE, t=4000",tha_Thai,52.909,53.247
+20k recipes,"SuperBPE, t=4000",kor_Hang,40.047,39.708
+20k recipes,"SuperBPE, t=4000",tur_Latn,41.388,40.991
+scaling (2 MB),"plain BPE, vocab 8000",eng_Latn,56.414,46.237
+scaling (2 MB),"plain BPE, vocab 8000",deu_Latn,64.874,54.159
+scaling (2 MB),"plain BPE, vocab 8000",rus_Cyrl,70.159,64.05
+scaling (2 MB),"plain BPE, vocab 8000",arb_Arab,61.889,54.115
+scaling (2 MB),"plain BPE, vocab 8000",zho_Hans,45.952,47.073
+scaling (2 MB),"plain BPE, vocab 8000",jpn_Jpan,49.942,51.257
+scaling (2 MB),"plain BPE, vocab 8000",hin_Deva,76.221,60.766
+scaling (2 MB),"plain BPE, vocab 8000",tha_Thai,66.91,67.722
+scaling (2 MB),"plain BPE, vocab 8000",kor_Hang,52.981,49.393
+scaling (2 MB),"plain BPE, vocab 8000",tur_Latn,58.941,50.159
+scaling (2 MB),"plain BPE, vocab 12000",eng_Latn,54.344,42.745
+scaling (2 MB),"plain BPE, vocab 12000",deu_Latn,61.906,50.043
+scaling (2 MB),"plain BPE, vocab 12000",rus_Cyrl,66.537,58.896
+scaling (2 MB),"plain BPE, vocab 12000",arb_Arab,58.696,49.87
+scaling (2 MB),"plain BPE, vocab 12000",zho_Hans,42.062,42.98
+scaling (2 MB),"plain BPE, vocab 12000",jpn_Jpan,46.145,47.238
+scaling (2 MB),"plain BPE, vocab 12000",hin_Deva,73.188,56.013
+scaling (2 MB),"plain BPE, vocab 12000",tha_Thai,59.148,59.818
+scaling (2 MB),"plain BPE, vocab 12000",kor_Hang,50.03,45.346
+scaling (2 MB),"plain BPE, vocab 12000",tur_Latn,56.332,45.979
+scaling (2 MB),"plain BPE, vocab 16000",eng_Latn,53.271,40.215
+scaling (2 MB),"plain BPE, vocab 16000",deu_Latn,60.309,47.34
+scaling (2 MB),"plain BPE, vocab 16000",rus_Cyrl,63.694,55.269
+scaling (2 MB),"plain BPE, vocab 16000",arb_Arab,56.942,47.351
+scaling (2 MB),"plain BPE, vocab 16000",zho_Hans,40.027,40.787
+scaling (2 MB),"plain BPE, vocab 16000",jpn_Jpan,43.725,44.615
+scaling (2 MB),"plain BPE, vocab 16000",hin_Deva,71.405,52.533
+scaling (2 MB),"plain BPE, vocab 16000",tha_Thai,55.093,55.73
+scaling (2 MB),"plain BPE, vocab 16000",kor_Hang,48.474,42.958
+scaling (2 MB),"plain BPE, vocab 16000",tur_Latn,54.597,43.166
+scaling (2 MB),"plain BPE, vocab 20000",eng_Latn,52.384,38.523
+scaling (2 MB),"plain BPE, vocab 20000",deu_Latn,59.282,45.662
+scaling (2 MB),"plain BPE, vocab 20000",rus_Cyrl,62.004,52.413
+scaling (2 MB),"plain BPE, vocab 20000",arb_Arab,55.605,45.264
+scaling (2 MB),"plain BPE, vocab 20000",zho_Hans,38.347,38.912
+scaling (2 MB),"plain BPE, vocab 20000",jpn_Jpan,42.019,42.771
+scaling (2 MB),"plain BPE, vocab 20000",hin_Deva,69.512,50.329
+scaling (2 MB),"plain BPE, vocab 20000",tha_Thai,52.194,52.769
+scaling (2 MB),"plain BPE, vocab 20000",kor_Hang,46.931,41.146
+scaling (2 MB),"plain BPE, vocab 20000",tur_Latn,53.46,41.33
+scaling (2 MB),"plain BPE, vocab 24000",eng_Latn,51.363,37.278
+scaling (2 MB),"plain BPE, vocab 24000",deu_Latn,58.298,44.094
+scaling (2 MB),"plain BPE, vocab 24000",rus_Cyrl,60.662,50.291
+scaling (2 MB),"plain BPE, vocab 24000",arb_Arab,54.717,43.659
+scaling (2 MB),"plain BPE, vocab 24000",zho_Hans,36.993,37.474
+scaling (2 MB),"plain BPE, vocab 24000",jpn_Jpan,40.475,41.216
+scaling (2 MB),"plain BPE, vocab 24000",hin_Deva,67.001,48.365
+scaling (2 MB),"plain BPE, vocab 24000",tha_Thai,49.513,50.14
+scaling (2 MB),"plain BPE, vocab 24000",kor_Hang,46.142,39.935
+scaling (2 MB),"plain BPE, vocab 24000",tur_Latn,52.631,39.778
+scaling (2 MB),"plain BPE, vocab 28000",eng_Latn,50.213,36.27
+scaling (2 MB),"plain BPE, vocab 28000",deu_Latn,57.558,42.883
+scaling (2 MB),"plain BPE, vocab 28000",rus_Cyrl,59.627,48.535
+scaling (2 MB),"plain BPE, vocab 28000",arb_Arab,53.991,42.401
+scaling (2 MB),"plain BPE, vocab 28000",zho_Hans,36.009,36.458
+scaling (2 MB),"plain BPE, vocab 28000",jpn_Jpan,39.383,40.111
+scaling (2 MB),"plain BPE, vocab 28000",hin_Deva,66.444,46.965
+scaling (2 MB),"plain BPE, vocab 28000",tha_Thai,47.591,48.152
+scaling (2 MB),"plain BPE, vocab 28000",kor_Hang,45.189,38.619
+scaling (2 MB),"plain BPE, vocab 28000",tur_Latn,51.906,38.427
+scaling (2 MB),"plain BPE, vocab 32000",eng_Latn,49.746,35.367
+scaling (2 MB),"plain BPE, vocab 32000",deu_Latn,56.704,41.861
+scaling (2 MB),"plain BPE, vocab 32000",rus_Cyrl,58.749,46.946
+scaling (2 MB),"plain BPE, vocab 32000",arb_Arab,53.182,41.466
+scaling (2 MB),"plain BPE, vocab 32000",zho_Hans,35.095,35.487
+scaling (2 MB),"plain BPE, vocab 32000",jpn_Jpan,38.485,39.148
+scaling (2 MB),"plain BPE, vocab 32000",hin_Deva,65.747,45.835
+scaling (2 MB),"plain BPE, vocab 32000",tha_Thai,46.273,46.75
+scaling (2 MB),"plain BPE, vocab 32000",kor_Hang,44.282,37.762
+scaling (2 MB),"plain BPE, vocab 32000",tur_Latn,51.373,37.341

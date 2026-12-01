@@ -1,0 +1,101 @@
+step,status,selected_language_index,left_symbol,right_symbol,merged_symbol,left_hex,right_hex,merged_hex,left_state,right_state,merged_state,merged_valid_utf8,category,count,selected_frequency,frequency_vector
+0,accepted,-1,č,Ċ,čĊ,0D,0A,0D 0A,complete,complete,complete,True,good,1,49715,5366;6255;3010;3798;6155;6971;2320;2513;7358;5969;49715
+1,accepted,-1,.,čĊ,.čĊ,2E,0D 0A,2E 0D 0A,complete,complete,complete,True,good,1,13569,2701;2243;1659;1378;152;62;314;78;2752;2230;13569
+2,accepted,-1,e,Ġ,eĠ,65,20,65 20,complete,complete,complete,True,good,1,12097,3720;4340;42;54;133;89;14;122;160;3423;12097
+3,accepted,-1,ãĢ,Ĥ,ãĢĤ,E3 80,82,E3 80 82,prefix,suffix,complete,True,good,1,12088,0;0;0;0;6217;5871;0;0;0;0;12088
+4,accepted,-1,ï¼,Į,ï¼Į,EF BC,8C,EF BC 8C,prefix,suffix,complete,True,good,1,11674,0;3;0;0;11495;176;0;0;0;0;11674
+5,accepted,-1,ãĢ,ģ,ãĢģ,E3 80,81,E3 80 81,prefix,suffix,complete,True,good,1,9968,0;2;0;0;2176;7790;0;0;0;0;9968
+6,accepted,-1,",",Ġ,",Ġ",2C,20,2C 20,complete,complete,complete,True,good,1,9032,2751;1648;1922;105;171;123;71;71;435;1735;9032
+7,accepted,-1,.,Ġ,.Ġ,2E,20,2E 20,complete,complete,complete,True,good,1,8484,2601;2501;112;220;87;57;14;59;356;2477;8484
+8,accepted,-1,à¥ĩ,Ġà¤,à¥ĩĠà¤,E0 A5 87,20 E0 A4,E0 A5 87 20 E0 A4,complete,prefix,prefix,False,recoverable,1,7588,0;0;0;0;0;0;7588;0;0;0;7588
+9,accepted,-1,en,Ġ,enĠ,65 6E,20,65 6E 20,complete,complete,complete,True,good,1,7107,452;5853;8;7;17;1;0;11;15;743;7107
+10,accepted,-1,å,¤,å¤,E5,A4,E5 A4,prefix,suffix,prefix,False,recoverable,1,6347,0;2;0;0;4699;1640;0;0;6;0;6347
+11,accepted,-1,å,®,å®,E5,AE,E5 AE,prefix,suffix,prefix,False,recoverable,1,6250,0;1;0;0;4430;1813;0;0;6;0;6250
+12,accepted,-1,er,Ġ,erĠ,65 72,20,65 72 20,complete,complete,complete,True,good,1,6114,908;4374;17;19;67;53;10;57;60;549;6114
+13,accepted,-1,à¸,¡,à¸¡,E0 B8,A1,E0 B8 A1,prefix,suffix,complete,True,good,1,5948,0;0;0;0;0;4;0;5944;0;0;5948
+14,accepted,-1,u,s,us,75,73,75 73,complete,complete,complete,True,good,1,5894,2126;2727;42;32;81;40;6;42;91;707;5894
+15,accepted,-1,o,m,om,6F,6D,6F 6D,complete,complete,complete,True,good,1,5886,2869;1379;64;114;173;94;29;106;296;762;5886
+16,accepted,-1,à¤,ķ,à¤ķ,E0 A4,95,E0 A4 95,prefix,suffix,complete,True,good,1,5847,0;0;0;0;0;0;5847;0;0;0;5847
+17,accepted,-1,ãģ,¦,ãģ¦,E3 81,A6,E3 81 A6,prefix,suffix,complete,True,good,1,5827,0;0;0;0;0;5827;0;0;0;0;5827
+18,accepted,-1,ä,½,ä½,E4,BD,E4 BD,prefix,suffix,prefix,False,recoverable,1,5822,0;0;0;0;4228;1591;0;0;3;0;5822
+19,accepted,-1,ãĤ,ĭ,ãĤĭ,E3 82,8B,E3 82 8B,prefix,suffix,complete,True,good,1,5786,0;0;0;0;0;5786;0;0;0;0;5786
+20,accepted,-1,ê,³,ê³,EA,B3,EA B3,prefix,suffix,prefix,False,recoverable,1,5759,0;1;0;0;0;0;0;0;5758;0;5759
+21,accepted,-1,un,d,und,75 6E,64,75 6E 64,complete,complete,complete,True,good,1,5754,600;4597;8;5;13;12;5;10;17;487;5754
+22,accepted,-1,t,i,ti,74,69,74 69,complete,complete,complete,True,good,1,5702,2224;1818;25;21;85;56;7;55;97;1314;5702
+23,accepted,-1,ç,Ķ,çĶ,E7,94,E7 94,prefix,suffix,prefix,False,recoverable,1,5649,1;0;0;0;3671;1976;0;0;1;0;5649
+24,accepted,-1,ãģ,¨,ãģ¨,E3 81,A8,E3 81 A8,prefix,suffix,complete,True,good,1,5618,0;1;0;0;0;5617;0;0;0;0;5618
+25,accepted,-1,ãģ,Ļ,ãģĻ,E3 81,99,E3 81 99,prefix,suffix,complete,True,good,1,5615,0;2;0;0;0;5613;0;0;0;0;5615
+26,accepted,-1,a,d,ad,61,64,61 64,complete,complete,complete,True,good,1,5603,1688;782;22;41;129;37;11;72;119;2702;5603
+27,accepted,-1,e,k,ek,65,6B,65 6B,complete,complete,complete,True,good,1,5522,229;697;2;1;6;8;2;5;7;4565;5522
+28,accepted,-1,å,Ī,åĪ,E5,88,E5 88,prefix,suffix,prefix,False,recoverable,1,5490,0;2;0;0;4012;1474;0;0;2;0;5490
+29,accepted,-1,Ġt,o,Ġto,20 74,6F,20 74 6F,complete,complete,complete,True,good,1,5462,4846;92;28;22;46;33;5;18;48;324;5462
+30,accepted,-1,ãĢĤ,čĊ,ãĢĤčĊ,E3 80 82,0D 0A,E3 80 82 0D 0A,complete,complete,complete,True,good,1,5449,0;0;0;0;2486;2963;0;0;0;0;5449
+31,accepted,-1,l,ar,lar,6C,61 72,6C 61 72,complete,complete,complete,True,good,1,5439,257;121;1;5;6;1;2;3;7;5036;5439
+32,accepted,-1,à¤,¤,à¤¤,E0 A4,A4,E0 A4 A4,prefix,suffix,complete,True,good,1,5410,0;0;0;0;0;0;5410;0;0;0;5410
+33,accepted,-1,à¸,£à¸,à¸£à¸,E0 B8,A3 E0 B8,E0 B8 A3 E0 B8,prefix,suffix,prefix,False,recoverable,1,5398,0;0;0;0;0;0;0;5398;0;0;5398
+34,accepted,-1,Ð,º,Ðº,D0,BA,D0 BA,prefix,suffix,complete,True,good,1,5392,0;0;5389;0;2;1;0;0;0;0;5392
+35,accepted,-1,Ñģ,ÑĤ,ÑģÑĤ,D1 81,D1 82,D1 81 D1 82,complete,complete,complete,True,good,1,5357,1;0;5356;0;0;0;0;0;0;0;5357
+36,accepted,-1,ãģ,ª,ãģª,E3 81,AA,E3 81 AA,prefix,suffix,complete,True,good,1,5356,0;1;0;0;0;5355;0;0;0;0;5356
+37,accepted,-1,ìĹ,Ĳ,ìĹĲ,EC 97,90,EC 97 90,prefix,suffix,complete,True,good,1,5337,0;1;0;0;0;0;0;0;5336;0;5337
+38,accepted,-1,ĠÐ,½,ĠÐ½,20 D0,BD,20 D0 BD,prefix,suffix,complete,True,good,1,5300,0;0;5300;0;0;0;0;0;0;0;5300
+39,accepted,-1,u,t,ut,75,74,75 74,complete,complete,complete,True,good,1,5281,2526;1926;25;11;58;45;9;38;89;554;5281
+40,accepted,-1,ãĤ,Ĵ,ãĤĴ,E3 82,92,E3 82 92,prefix,suffix,complete,True,good,1,5231,0;0;0;0;0;5231;0;0;0;0;5231
+41,accepted,-1,ãģ,Ł,ãģŁ,E3 81,9F,E3 81 9F,prefix,suffix,complete,True,good,1,5143,0;2;0;0;0;5141;0;0;0;0;5143
+42,accepted,-1,à¥Ģ,Ġà¤,à¥ĢĠà¤,E0 A5 80,20 E0 A4,E0 A5 80 20 E0 A4,complete,prefix,prefix,False,recoverable,1,5108,0;0;0;0;0;0;5108;0;0;0;5108
+43,accepted,-1,ì,Ħ,ìĦ,EC,84,EC 84,prefix,suffix,prefix,False,recoverable,1,5091,0;0;0;0;0;0;0;0;5091;0;5091
+44,accepted,-1,en,t,ent,65 6E,74,65 6E 74,complete,complete,complete,True,good,1,5081,2980;1485;26;36;55;46;12;47;107;287;5081
+45,accepted,-1,å,ľ,åľ,E5,9C,E5 9C,prefix,suffix,prefix,False,recoverable,1,5047,1;0;0;0;4484;556;0;0;6;0;5047
+46,accepted,-1,à¸ĩ,à¸,à¸ĩà¸,E0 B8 87,E0 B8,E0 B8 87 E0 B8,complete,prefix,prefix,False,recoverable,1,5002,0;0;0;0;0;0;0;5002;0;0;5002
+47,accepted,-1,ĠØ,¨,ĠØ¨,20 D8,A8,20 D8 A8,prefix,suffix,complete,True,good,1,4976,0;0;0;4976;0;0;0;0;0;0;4976
+48,accepted,-1,ãģ,¯,ãģ¯,E3 81,AF,E3 81 AF,prefix,suffix,complete,True,good,1,4964,0;2;0;0;0;4962;0;0;0;0;4964
+49,accepted,-1,à¤,¹,à¤¹,E0 A4,B9,E0 A4 B9,prefix,suffix,complete,True,good,1,4934,0;0;0;0;0;0;4934;0;0;0;4934
+50,accepted,-1,Ġo,f,Ġof,20 6F,66,20 6F 66,complete,complete,complete,True,good,1,4891,4380;172;26;57;54;25;7;16;67;87;4891
+51,accepted,-1,íķ,ĺ,íķĺ,ED 95,98,ED 95 98,prefix,suffix,complete,True,good,1,4804,0;2;0;0;0;0;0;0;4802;0;4804
+52,accepted,-1,u,l,ul,75,6C,75 6C,complete,complete,complete,True,good,1,4788,1477;574;25;29;32;35;11;13;59;2533;4788
+53,accepted,-1,à¤¾,Ġà¤,à¤¾Ġà¤,E0 A4 BE,20 E0 A4,E0 A4 BE 20 E0 A4,complete,prefix,prefix,False,recoverable,1,4760,0;0;0;0;0;0;4760;0;0;0;4760
+54,accepted,-1,Ġì,ŀ,Ġìŀ,20 EC,9E,20 EC 9E,prefix,suffix,prefix,False,recoverable,1,4741,0;0;0;0;0;0;0;0;4741;0;4741
+55,accepted,-1,à¸,§,à¸§,E0 B8,A7,E0 B8 A7,prefix,suffix,complete,True,good,1,4739,0;0;0;0;0;0;0;4739;0;0;4739
+56,accepted,-1,ãģ,Į,ãģĮ,E3 81,8C,E3 81 8C,prefix,suffix,complete,True,good,1,4735,5;2;0;0;0;4728;0;0;0;0;4735
+57,accepted,-1,å,Ĳ,åĲ,E5,90,E5 90,prefix,suffix,prefix,False,recoverable,1,4734,0;1;0;0;3390;1338;0;0;5;0;4734
+58,accepted,-1,o,l,ol,6F,6C,6F 6C,complete,complete,complete,True,good,1,4719,1483;1668;36;30;62;48;9;44;83;1256;4719
+59,accepted,-1,ìĿ,Ħ,ìĿĦ,EC 9D,84,EC 9D 84,prefix,suffix,complete,True,good,1,4704,0;1;0;0;0;0;0;0;4703;0;4704
+60,accepted,-1,Ð,²,Ð²,D0,B2,D0 B2,prefix,suffix,complete,True,good,1,4690,2;0;4685;0;3;0;0;0;0;0;4690
+61,accepted,-1,Ø,Ń,ØŃ,D8,AD,D8 AD,prefix,suffix,complete,True,good,1,4664,0;0;0;4664;0;0;0;0;0;0;4664
+62,accepted,-1,Ðµ,Ð½,ÐµÐ½,D0 B5,D0 BD,D0 B5 D0 BD,complete,complete,complete,True,good,1,4652,0;0;4652;0;0;0;0;0;0;0;4652
+63,accepted,-1,à¸,ļ,à¸ļ,E0 B8,9A,E0 B8 9A,prefix,suffix,complete,True,good,1,4632,0;0;0;0;0;2;0;4630;0;0;4632
+64,accepted,-1,i,c,ic,69,63,69 63,complete,complete,complete,True,good,1,4574,2613;535;38;97;153;96;52;123;308;559;4574
+65,accepted,-1,ìĿ,ĺ,ìĿĺ,EC 9D,98,EC 9D 98,prefix,suffix,complete,True,good,1,4571,0;0;0;0;0;0;0;0;4571;0;4571
+66,accepted,-1,à¥,Ī,à¥Ī,E0 A5,88,E0 A5 88,prefix,suffix,complete,True,good,1,4557,0;0;0;0;0;0;4557;0;0;0;4557
+67,accepted,-1,ãģ,¾,ãģ¾,E3 81,BE,E3 81 BE,prefix,suffix,complete,True,good,1,4549,0;0;0;0;0;4549;0;0;0;0;4549
+68,accepted,-1,ê,°,ê°,EA,B0,EA B0,prefix,suffix,prefix,False,recoverable,1,4538,0;2;0;0;0;0;0;0;4536;0;4538
+69,accepted,-1,Ġì,Ŀ,ĠìĿ,20 EC,9D,20 EC 9D,prefix,suffix,prefix,False,recoverable,1,4536,0;0;0;0;0;0;0;0;4536;0;4536
+70,accepted,-1,à¹,ģà¸,à¹ģà¸,E0 B9,81 E0 B8,E0 B9 81 E0 B8,prefix,suffix,prefix,False,recoverable,1,4536,0;0;0;0;0;2;0;4534;0;0;4536
+71,accepted,-1,ĠÙ,ģ,ĠÙģ,20 D9,81,20 D9 81,prefix,suffix,complete,True,good,1,4532,0;0;0;4532;0;0;0;0;0;0;4532
+72,accepted,-1,i,ch,ich,69,63 68,69 63 68,complete,complete,complete,True,good,1,4499,497;3927;4;5;11;7;1;5;9;33;4499
+73,accepted,-1,ĠÐ,¸,ĠÐ¸,20 D0,B8,20 D0 B8,prefix,suffix,complete,True,good,1,4451,0;0;4450;0;0;1;0;0;0;0;4451
+74,accepted,-1,ì,ł,ìł,EC,A0,EC A0,prefix,suffix,prefix,False,recoverable,1,4445,0;0;0;0;0;0;0;0;4445;0;4445
+75,accepted,-1,à¸,Ķ,à¸Ķ,E0 B8,94,E0 B8 94,prefix,suffix,complete,True,good,1,4430,0;0;0;0;0;2;0;4428;0;0;4430
+76,accepted,-1,à¸,´,à¸´,E0 B8,B4,E0 B8 B4,prefix,suffix,complete,True,good,1,4416,0;0;0;0;0;2;0;4414;0;0;4416
+77,accepted,-1,à¸,ģà¸,à¸ģà¸,E0 B8,81 E0 B8,E0 B8 81 E0 B8,prefix,suffix,prefix,False,recoverable,1,4399,0;0;0;0;0;0;0;4399;0;0;4399
+78,accepted,-1,i,m,im,69,6D,69 6D,complete,complete,complete,True,good,1,4372,1073;569;10;27;35;23;5;46;36;2548;4372
+79,accepted,-1,æ,ĸ,æĸ,E6,96,E6 96,prefix,suffix,prefix,False,recoverable,1,4365,1;0;0;0;3082;1278;0;0;4;0;4365
+80,accepted,-1,à¤,¸,à¤¸,E0 A4,B8,E0 A4 B8,prefix,suffix,complete,True,good,1,4354,0;0;0;0;0;0;4354;0;0;0;4354
+81,accepted,-1,ë,¡,ë¡,EB,A1,EB A1,prefix,suffix,prefix,False,recoverable,1,4296,0;2;0;0;0;0;0;0;4294;0;4296
+82,accepted,-1,à¥,ģ,à¥ģ,E0 A5,81,E0 A5 81,prefix,suffix,complete,True,good,1,4292,0;0;0;0;0;0;4292;0;0;0;4292
+83,accepted,-1,s,Ġ,sĠ,73,20,73 20,complete,complete,complete,True,good,1,4244,2575;1120;34;17;66;76;15;71;103;167;4244
+84,accepted,-1,è,¿,è¿,E8,BF,E8 BF,prefix,suffix,prefix,False,recoverable,1,4239,0;2;0;0;3878;359;0;0;0;0;4239
+85,accepted,-1,ĠØ,£,ĠØ£,20 D8,A3,20 D8 A3,prefix,suffix,complete,True,good,1,4233,0;0;0;4233;0;0;0;0;0;0;4233
+86,accepted,-1,ĠÐ,¾,ĠÐ¾,20 D0,BE,20 D0 BE,prefix,suffix,complete,True,good,1,4217,0;0;4217;0;0;0;0;0;0;0;4217
+87,accepted,-1,Ð¾Ð,²,Ð¾Ð²,D0 BE D0,B2,D0 BE D0 B2,prefix,suffix,complete,True,good,1,4190,0;0;4189;0;1;0;0;0;0;0;4190
+88,accepted,-1,à¤°,Ġà¤,à¤°Ġà¤,E0 A4 B0,20 E0 A4,E0 A4 B0 20 E0 A4,complete,prefix,prefix,False,recoverable,1,4175,0;0;0;0;0;0;4175;0;0;0;4175
+89,accepted,-1,l,er,ler,6C,65 72,6C 65 72,complete,complete,complete,True,good,1,4157,120;535;1;3;8;21;0;4;10;3455;4157
+90,accepted,-1,i,on,ion,69,6F 6E,69 6F 6E,complete,complete,complete,True,good,1,4145,2477;1139;36;52;96;52;21;69;100;103;4145
+91,accepted,-1,à¸,¥,à¸¥,E0 B8,A5,E0 B8 A5,prefix,suffix,complete,True,good,1,4121,0;0;0;0;0;0;0;4121;0;0;4121
+92,accepted,-1,æ,Ī,æĪ,E6,88,E6 88,prefix,suffix,prefix,False,recoverable,1,4119,0;1;0;0;3609;507;0;0;2;0;4119
+93,accepted,-1,ãĥ,³,ãĥ³,E3 83,B3,E3 83 B3,prefix,suffix,complete,True,good,1,4116,0;1;0;0;1;4114;0;0;0;0;4116
+94,accepted,-1,Ã,¤,Ã¤,C3,A4,C3 A4,prefix,suffix,complete,True,good,1,4105,1;4094;0;0;0;3;0;0;4;3;4105
+95,accepted,-1,0,0,00,30,30,30 30,complete,complete,complete,True,good,1,4095,665;664;156;316;738;272;105;176;564;439;4095
+96,accepted,-1,ì,§,ì§,EC,A7,EC A7,prefix,suffix,prefix,False,recoverable,1,4083,0;1;0;0;0;0;0;0;4082;0;4083
+97,accepted,-1,u,m,um,75,6D,75 6D,complete,complete,complete,True,good,1,4075,764;1650;21;27;24;27;10;36;50;1466;4075
+98,accepted,-1,un,g,ung,75 6E,67,75 6E 67,complete,complete,complete,True,good,1,4072,95;3889;2;5;10;2;3;2;13;51;4072
+99,accepted,-1,ÙĬ,Ø©,ÙĬØ©,D9 8A,D8 A9,D9 8A D8 A9,complete,complete,complete,True,good,1,4055,0;0;0;4055;0;0;0;0;0;0;4055
