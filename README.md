@@ -55,7 +55,7 @@ Train all strategies and evaluate them on the development set:
 ```bash
 python run_enth_experiments.py --symbols 30000
 python run_enth_experiments.py --dry-run     # print the commands without running them
-python evaluate_bpe_runs.py --corpus enth --symbols 30000
+
 ```
 
 Outputs go to `benchmark_outputs/`: the merge lists, the merge logs, and
